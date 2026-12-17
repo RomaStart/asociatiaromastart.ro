@@ -16,9 +16,9 @@ img{display:block;max-width:100%}
 .vis{background:#fff;border-bottom:1px solid var(--line)}
 .vis .wrap{display:flex;align-items:center;justify-content:center;gap:clamp(18px,4vw,48px);padding-block:10px;flex-wrap:wrap}
 .vis .wrap{gap:clamp(14px,3vw,36px) clamp(18px,3.5vw,40px)}
-.vis .eu{height:44px}.vis .evz{height:30px}.vis .nv{height:40px}.vis .eg{height:26px}.vis .rv{height:20px}
+.vis .eu{height:46px}.vis .evz{height:34px}.vis .nv{height:46px}.vis .eg{height:36px}.vis .rv{height:29px}
 .vis .sep{width:1px;height:34px;background:var(--line)}
-@media(max-width:700px){.vis .sep{display:none}.vis .eu{height:38px}.vis .evz{height:26px}.vis .nv{height:34px}.vis .eg{height:22px}.vis .rv{height:17px}}
+@media(max-width:700px){.vis .sep{display:none}.vis .eu{height:40px}.vis .evz{height:29px}.vis .nv{height:39px}.vis .eg{height:31px}.vis .rv{height:25px}}
 /* nav */
 .nav{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 1px 0 var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
