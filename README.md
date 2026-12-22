@@ -14,11 +14,18 @@ Site-ul Asociației Roma Start. Site static (HTML + CSS), fără pas de build.
 
 1. Editați fișierul dorit direct pe GitHub (iconița creion) sau încărcați o versiune nouă (Add file > Upload files).
 2. Salvați cu „Commit changes”.
-3. Netlify publică automat versiunea nouă în 1–2 minute.
+3. Cloudflare publică automat versiunea nouă în 1–2 minute.
+
+## Găzduire
+
+- Cloudflare > Workers & Pages > proiectul `asociatiaromastart`, legat de acest repository, branch-ul `main`.
+- Configurarea publicării este în `wrangler.jsonc` și `.assetsignore`: nu ștergeți aceste fișiere.
+- Domeniul este înregistrat la Romarg și folosește nameserverele Cloudflare
+  (`abdullah.ns.cloudflare.com`, `dolly.ns.cloudflare.com`).
+- Vizitele se văd în Cloudflare > Web analytics.
 
 ## Reguli de vizibilitate (proiectul ROVA)
 
-Pe pagina `rs-act/` trebuie să rămână: sigla UE și sigla EVZ cu mențiunea
-„Proiect realizat cu sprijinul Fundației EVZ” (sus), siglele Nevo Parudimos, ERGO Network și ROVA,
+Pe pagina `rs-act/` trebuie să rămână: sigla UE și sigla EVZ (sus), siglele Nevo Parudimos, ERGO Network și ROVA,
 plus textul complet de finanțare și disclaimerul (jos). Orice modificare majoră a site-ului se trimite
 pentru aprobare la granturi@nevoparudimos.ro cu minimum 10 zile înainte de publicare.
