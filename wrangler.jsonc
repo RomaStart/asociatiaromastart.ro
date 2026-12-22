@@ -1,0 +1,9 @@
+{
+  // Site static: Cloudflare Workers servește fișierele din acest folder, fără pas de build.
+  "name": "asociatiaromastart",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "html_handling": "auto-trailing-slash"
+  }
+}
