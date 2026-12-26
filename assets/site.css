@@ -24,13 +24,13 @@ img{display:block;max-width:100%}
 .nav .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
 .brand .em{height:46px}.brand .wm{height:30px}
-.menu{display:flex;gap:4px;list-style:none;margin:0;padding:0}
-.menu a{display:block;padding:10px 12px;color:var(--navy);text-decoration:none;font-weight:700;font-size:15px;border-bottom:3px solid transparent}
+.menu{display:flex;gap:0;list-style:none;margin:0;padding:0}
+.menu a{display:block;white-space:nowrap;padding:10px 9px;color:var(--navy);text-decoration:none;font-weight:700;font-size:15px;border-bottom:3px solid transparent}
 .menu a[aria-current=page]{border-color:var(--red)}
 .menu a:hover{color:var(--red)}
 .sos{background:var(--red);color:#fff!important;text-decoration:none;font-weight:800;font-size:14px;padding:10px 14px;white-space:nowrap}
 .mt{display:none;background:none;border:2px solid var(--navy);color:var(--navy);font:800 14px Archivo;padding:9px 12px;cursor:pointer}
-@media(max-width:860px){.brand .wm{display:none}.mt{display:block}.menu{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;padding:8px clamp(16px,4vw,40px) 16px;box-shadow:0 8px 16px rgba(0,0,0,.08)}.nav.open .menu{display:flex}.menu a{padding:14px 0;border:0;border-bottom:1px solid var(--line)}}
+@media(max-width:1180px){.brand .wm{display:none}.mt{display:block}.menu{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;padding:8px clamp(16px,4vw,40px) 16px;box-shadow:0 8px 16px rgba(0,0,0,.08)}.nav.open .menu{display:flex}.menu a{padding:14px 0;border:0;border-bottom:1px solid var(--line)}}
 /* footer */
 .fund{background:#fff;border-top:1px solid var(--line)}
 .fund .logos{display:flex;align-items:center;justify-content:center;gap:clamp(28px,6vw,72px);padding:28px 0 20px;flex-wrap:wrap}
@@ -45,3 +45,5 @@ img{display:block;max-width:100%}
 @font-face{font-family:Unbounded;font-weight:700;font-display:swap;src:url(unbounded-700.woff2) format("woff2")}
 @font-face{font-family:Unbounded;font-weight:900;font-display:swap;src:url(unbounded-900.woff2) format("woff2")}
 .ub{font-family:Unbounded,Archivo,sans-serif}
+@media(max-width:480px){.nav .wrap{gap:10px}.sos{flex:none;font-size:13px;padding:10px 9px;letter-spacing:-.01em}.mt{flex:none;padding:9px 10px}}
+.brand .sg{height:62px;width:auto}.vis+.nav .brand .sg{height:46px}.nav .wrap{min-height:74px}

@@ -4,11 +4,22 @@ Site-ul Asociației Roma Start. Site static (HTML + CSS), fără pas de build.
 
 ## Structura
 
-- `index.html` – prima pagină (Acasă, Despre noi, Contact)
-- `rs-act/index.html` – pagina proiectului RS-ACT+, cu ghidul juridic integral
+- `index.html` – Acasă
+- `despre-noi/`, `proiecte/`, `implica-te/`, `contact/`, `protectia-datelor/` – paginile site-ului
+- `rs-act/index.html` – microsite-ul cu ghidul juridic integral (aici duce codul QR: nu schimbați adresa)
 - `rs-act/RS-ACT-ghid-de-buzunar.pdf` – broșura de buzunar (PDF)
 - `rs-act/modele/` – modelele de sesizare în format Word
-- `assets/` – stiluri (`site.css`), fonturi (Archivo, Unbounded), logo-uri și fotografii
+- `assets/` – stiluri (`site.css` comun, `pagini.css` pentru paginile din afara ghidului), fonturi, logo-uri, imagini
+- `assets/medalion.js` – medalionul 3D de pe prima pagină (three.js + sigla vectorială); dacă nu pornește, se vede imaginea siglei
+- `_schite/` – schițe care NU se publică (vezi `.assetsignore`)
+- `sitemap.xml`, `robots.txt` – pentru motoarele de căutare
+
+Meniul și subsolul se repetă în fiecare pagină. Dacă schimbați ceva în ele, schimbați peste tot.
+
+## Proiectul RS-ACT+
+
+Proiectul se prezintă doar pe pagina `rs-act/`, aprobată de finanțator. Celelalte pagini doar trimit acolo.
+Blogul se adaugă când există primul articol: modelul este în `_schite/model-articol.html`.
 
 ## Cum se modifică
 
