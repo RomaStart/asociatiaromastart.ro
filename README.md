@@ -10,7 +10,7 @@ Site-ul Asociației Roma Start. Site static (HTML + CSS), fără pas de build.
 - `rs-act/RS-ACT-ghid-de-buzunar.pdf` – broșura de buzunar (PDF)
 - `rs-act/modele/` – modelele de sesizare în format Word
 - `assets/` – stiluri (`site.css` comun, `pagini.css` pentru paginile din afara ghidului), fonturi, logo-uri, imagini
-- `assets/medalion.js` – medalionul 3D de pe prima pagină (three.js + sigla vectorială); dacă nu pornește, se vede imaginea siglei
+- `assets/trei-d.js` – medalionul și obiectele 3D din pagini (three.js); dacă 3D-ul nu pornește, paginile rămân complete, cu sigla ca imagine
 - `_schite/` – schițe care NU se publică (vezi `.assetsignore`)
 - `sitemap.xml`, `robots.txt` – pentru motoarele de căutare
 
